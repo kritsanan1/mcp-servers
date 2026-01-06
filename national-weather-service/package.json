@@ -9,7 +9,7 @@
 		"check": "npx @biomejs/biome check --write --unsafe"
 	},
 	"dependencies": {
-		"@modelcontextprotocol/sdk": "^1.0.0",
+		"@modelcontextprotocol/sdk": "^1.25.1",
 		"zod": "^3.22.0"
 	},
 	"devDependencies": {},
